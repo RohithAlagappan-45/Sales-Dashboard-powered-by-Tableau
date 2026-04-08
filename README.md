@@ -1,4 +1,4 @@
-<img width="1625" height="766" alt="image" src="https://github.com/user-attachments/assets/8b5c980e-cbc5-4d82-9b4a-518fa5b0712c" /># Amazon-Dashboard-powered-by-Tableau
+<img width="1625" height="766" alt="image" src="https://github.com/user-attachments/assets/8b5c980e-cbc5-4d82-9b4a-518fa5b0712c" /> Amazon-Dashboard-powered-by-Tableau
 
 ## 📌 Overview
 
@@ -53,5 +53,3 @@ https://public.tableau.com/app/profile/rohith.a8777/viz/amazon_17630159034470/Da
 * Incorporate recommendation system for content insights
 
 ---
-
-⭐ This project demonstrates practical skills in **Business Intelligence, Data Visualization, and Analytical Thinking**.
